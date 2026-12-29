@@ -225,4 +225,4 @@ Este projeto está sob a licença MIT.
 
 Para dúvidas ou problemas:
 - Abra uma issue no GitHub
-- Entre em contato: seu-email@example.com
+- Entre em contato: as3904844@example.com
